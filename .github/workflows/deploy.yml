@@ -1,0 +1,25 @@
+# Publica la app y las reglas en Firebase cada vez que hacés push a main.
+# Necesita dos secretos en GitHub (Settings → Secrets and variables → Actions):
+#   FIREBASE_PROJECT_ID       → el id de tu proyecto (ej. que-pedimos)
+#   FIREBASE_SERVICE_ACCOUNT  → el JSON completo de una cuenta de servicio (ver README)
+name: Deploy a Firebase
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Credenciales
+        run: echo '${{ secrets.FIREBASE_SERVICE_ACCOUNT }}' > "$HOME/sa.json"
+      - name: Deploy (hosting + reglas de Firestore)
+        run: npx --yes firebase-tools@13 deploy --only hosting,firestore:rules --project "${{ secrets.FIREBASE_PROJECT_ID }}" --non-interactive
+        env:
+          GOOGLE_APPLICATION_CREDENTIALS: /home/runner/sa.json

@@ -1,0 +1,15 @@
+{
+  "name": "que-pedimos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Votación de platos para la cena de amigos en Pandas.",
+  "scripts": {
+    "dev": "firebase emulators:start --only hosting",
+    "deploy": "firebase deploy --only hosting,firestore:rules",
+    "deploy:app": "firebase deploy --only hosting",
+    "deploy:rules": "firebase deploy --only firestore:rules"
+  },
+  "devDependencies": {
+    "firebase-tools": "^13.0.0"
+  }
+}

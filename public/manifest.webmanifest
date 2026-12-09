@@ -1,0 +1,16 @@
+{
+  "name": "¿Qué pedimos?",
+  "short_name": "Qué pedimos",
+  "description": "Votación de platos para la cena del grupo.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0ede8",
+  "theme_color": "#f0ede8",
+  "lang": "es",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

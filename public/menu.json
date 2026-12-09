@@ -1,0 +1,845 @@
+{
+ "titulo": "¿Qué pedimos?",
+ "sub": "Votá por hasta 3 platos y elegí cómo te gusta el picante. Si falta algo, proponelo.",
+ "cats": [
+  "Entradas",
+  "Dim sum",
+  "Platos fríos",
+  "Cazuelas y ollas",
+  "Res",
+  "Cerdo",
+  "Pollo",
+  "Mariscos",
+  "Vegetales y otros",
+  "Platos con arroz",
+  "Fideos fritos",
+  "Sopas"
+ ],
+ "items": [
+  {
+   "id": "rF1",
+   "nombre": "F1. Carne de res picante",
+   "cat": "Platos fríos",
+   "pica": true
+  },
+  {
+   "id": "rF2",
+   "nombre": "F2. Orejas de cerdo picante",
+   "cat": "Platos fríos",
+   "pica": true
+  },
+  {
+   "id": "rF3",
+   "nombre": "F3. Pepino picante frío",
+   "cat": "Platos fríos",
+   "pica": true
+  },
+  {
+   "id": "rF4",
+   "nombre": "F4. Mondongo picante",
+   "cat": "Platos fríos"
+  },
+  {
+   "id": "rF5",
+   "nombre": "F5. Pollo picante",
+   "cat": "Platos fríos",
+   "pica": true
+  },
+  {
+   "id": "rF6",
+   "nombre": "F6. Pollo hervido con salsa de cebollín y jengibre",
+   "desc": "Medio o entero",
+   "cat": "Platos fríos"
+  },
+  {
+   "id": "rF7",
+   "nombre": "F7. Ensalada fría de alga picante",
+   "cat": "Platos fríos",
+   "pica": true
+  },
+  {
+   "id": "rF8",
+   "nombre": "F8. Raíz de loto picante",
+   "cat": "Platos fríos",
+   "pica": true
+  },
+  {
+   "id": "rF9",
+   "nombre": "F9. Barriga de cerdo con ajo picante",
+   "cat": "Platos fríos",
+   "pica": true
+  },
+  {
+   "id": "rF10",
+   "nombre": "F10. Tiritas de tofu frío picante",
+   "cat": "Platos fríos",
+   "pica": true
+  },
+  {
+   "id": "rF11",
+   "nombre": "F11. Fideo ancho picante",
+   "cat": "Platos fríos",
+   "pica": true
+  },
+  {
+   "id": "rF12",
+   "nombre": "F12. Huevo de mil años picante",
+   "cat": "Platos fríos",
+   "pica": true
+  },
+  {
+   "id": "rF13",
+   "nombre": "F13. Codillo de cerdo con salsa picante",
+   "cat": "Platos fríos"
+  },
+  {
+   "id": "rF14",
+   "nombre": "F14. Mix frío picante con carne y vegetales",
+   "cat": "Platos fríos",
+   "pica": true
+  },
+  {
+   "id": "rF15",
+   "nombre": "F15. Sashimi de salmón",
+   "cat": "Platos fríos"
+  },
+  {
+   "id": "r1",
+   "nombre": "1. Carnes mixtas picante",
+   "desc": "Calamar, res, salchicha y vegetales",
+   "cat": "Cazuelas y ollas",
+   "pica": true
+  },
+  {
+   "id": "r2",
+   "nombre": "2. Cazuela de camarón con fideos de frijol verde y ajo",
+   "cat": "Cazuelas y ollas"
+  },
+  {
+   "id": "r3",
+   "nombre": "3. Cazuela de hongo y pollo en salsa",
+   "cat": "Cazuelas y ollas"
+  },
+  {
+   "id": "r4",
+   "nombre": "4. Cazuela de pezuña de cerdo",
+   "cat": "Cazuelas y ollas",
+   "pica": true
+  },
+  {
+   "id": "r5",
+   "nombre": "5. Cazuela de chícharos con tripa de cerdo",
+   "desc": "Nombre traducido del chino",
+   "cat": "Cazuelas y ollas",
+   "pica": true
+  },
+  {
+   "id": "r6",
+   "nombre": "6. Estofado de tomate y cecina de res",
+   "cat": "Cazuelas y ollas"
+  },
+  {
+   "id": "r7",
+   "nombre": "7. Cazuela picante de pato con olores",
+   "cat": "Cazuelas y ollas",
+   "pica": true
+  },
+  {
+   "id": "r8",
+   "nombre": "8. Olla picante de calamar salteado con verduras",
+   "cat": "Cazuelas y ollas",
+   "pica": true
+  },
+  {
+   "id": "r9",
+   "nombre": "9. Olla picante de camarón salteado con verduras",
+   "cat": "Cazuelas y ollas",
+   "pica": true
+  },
+  {
+   "id": "r10",
+   "nombre": "10. Olla de alitas fritas picantes salteadas con verduras",
+   "cat": "Cazuelas y ollas",
+   "pica": true
+  },
+  {
+   "id": "r11",
+   "nombre": "11. Olla picante de tripa de cerdo",
+   "desc": "Nombre traducido del chino",
+   "cat": "Cazuelas y ollas",
+   "pica": true
+  },
+  {
+   "id": "r12",
+   "nombre": "12. Mix de todo",
+   "desc": "Mondongo de res, sangre de pato, res y jamón",
+   "cat": "Cazuelas y ollas",
+   "pica": true
+  },
+  {
+   "id": "r13",
+   "nombre": "13. Olla de lengua de res y tomate",
+   "cat": "Cazuelas y ollas"
+  },
+  {
+   "id": "r14",
+   "nombre": "14. Cazuela con cerdo, maíz y papa",
+   "cat": "Cazuelas y ollas"
+  },
+  {
+   "id": "r15",
+   "nombre": "15. Albóndigas de cerdo",
+   "cat": "Cazuelas y ollas",
+   "pica": true
+  },
+  {
+   "id": "r16",
+   "nombre": "16. Bolitas de cerdo en olla de tomate",
+   "cat": "Cazuelas y ollas"
+  },
+  {
+   "id": "r17",
+   "nombre": "17. Olla de cordero con yuba de soya",
+   "cat": "Cazuelas y ollas"
+  },
+  {
+   "id": "r18",
+   "nombre": "18. Conejo salteado con chiles",
+   "cat": "Cazuelas y ollas",
+   "pica": true
+  },
+  {
+   "id": "r19",
+   "nombre": "19. Tiritas de res fritas salteadas en chile seco",
+   "cat": "Cazuelas y ollas",
+   "pica": true
+  },
+  {
+   "id": "r30",
+   "nombre": "30. Carne de res en sopa picante",
+   "cat": "Res",
+   "pica": true
+  },
+  {
+   "id": "r31",
+   "nombre": "31. Tiritas de res con chile picante",
+   "cat": "Res",
+   "pica": true
+  },
+  {
+   "id": "r32",
+   "nombre": "32. Carne de res salteada a la pimienta",
+   "cat": "Res"
+  },
+  {
+   "id": "r33",
+   "nombre": "33. Carne de res salteada con olores y culantro",
+   "cat": "Res",
+   "pica": true
+  },
+  {
+   "id": "r34",
+   "nombre": "34. Carne de res a la plancha",
+   "cat": "Res",
+   "pica": true
+  },
+  {
+   "id": "r35",
+   "nombre": "35. Carne de res picante al comino",
+   "cat": "Res",
+   "pica": true
+  },
+  {
+   "id": "r36",
+   "nombre": "36. Carne salteada con brócoli",
+   "cat": "Res"
+  },
+  {
+   "id": "r37",
+   "nombre": "37. Carne de res en sopa amarilla",
+   "cat": "Res",
+   "pica": true
+  },
+  {
+   "id": "r38",
+   "nombre": "38. Tiritas de carne de res con apio",
+   "cat": "Res"
+  },
+  {
+   "id": "r39",
+   "nombre": "39. Costilla de res a la pimienta",
+   "cat": "Res"
+  },
+  {
+   "id": "r40",
+   "nombre": "40. Carne de res salteada con choysam",
+   "cat": "Res"
+  },
+  {
+   "id": "r41",
+   "nombre": "41. Short rib con salsa pimienta",
+   "cat": "Res"
+  },
+  {
+   "id": "r45",
+   "nombre": "45. Cerdo con bambú",
+   "cat": "Cerdo"
+  },
+  {
+   "id": "r46",
+   "nombre": "46. Carne con pellejo recocido",
+   "cat": "Cerdo",
+   "pica": true
+  },
+  {
+   "id": "r47",
+   "nombre": "47. Costilla en salsa picante",
+   "cat": "Cerdo",
+   "pica": true
+  },
+  {
+   "id": "r48",
+   "nombre": "48. Tocino salteado Szechuan",
+   "cat": "Cerdo",
+   "pica": true
+  },
+  {
+   "id": "r49",
+   "nombre": "49. Chorizo chino Szechuan picante",
+   "cat": "Cerdo",
+   "pica": true
+  },
+  {
+   "id": "r50",
+   "nombre": "50. Tiritas de cerdo en salsa picante",
+   "cat": "Cerdo",
+   "pica": true
+  },
+  {
+   "id": "r51",
+   "nombre": "51. Cerdo con champiñón u hongo oreja",
+   "cat": "Cerdo"
+  },
+  {
+   "id": "r52",
+   "nombre": "52. Costilla de cerdo a la pimienta",
+   "cat": "Cerdo"
+  },
+  {
+   "id": "r53",
+   "nombre": "53. Costilla frita empanizada en salsa agridulce",
+   "cat": "Cerdo"
+  },
+  {
+   "id": "r54",
+   "nombre": "54. Barriga de cerdo al vapor",
+   "cat": "Cerdo"
+  },
+  {
+   "id": "r55",
+   "nombre": "55. Estofado de cerdo en salsa soya",
+   "cat": "Cerdo",
+   "pica": true
+  },
+  {
+   "id": "r56",
+   "nombre": "56. Tajadas de cerdo en sopa picante",
+   "cat": "Cerdo",
+   "pica": true
+  },
+  {
+   "id": "r57",
+   "nombre": "57. Panza salteada a fuego alto",
+   "desc": "Nombre traducido del chino",
+   "cat": "Cerdo",
+   "pica": true
+  },
+  {
+   "id": "r58",
+   "nombre": "58. Tajadas de cerdo frito a la naranja",
+   "cat": "Cerdo"
+  },
+  {
+   "id": "r59",
+   "nombre": "59. Tiritas de cerdo en salsa dulce con cebollín",
+   "cat": "Cerdo"
+  },
+  {
+   "id": "r60",
+   "nombre": "60. Tiritas de carne de cerdo con chile verde",
+   "cat": "Cerdo",
+   "pica": true
+  },
+  {
+   "id": "r61",
+   "nombre": "61. Codillo de cerdo en salsa picante",
+   "cat": "Cerdo",
+   "pica": true
+  },
+  {
+   "id": "r62",
+   "nombre": "62. Costilla al ajillo",
+   "cat": "Cerdo"
+  },
+  {
+   "id": "r63",
+   "nombre": "63. Cerdo frito agridulce",
+   "cat": "Cerdo"
+  },
+  {
+   "id": "r64",
+   "nombre": "64. Panza de cerdo salteada con verdura ácida",
+   "desc": "Nombre traducido del chino",
+   "cat": "Cerdo"
+  },
+  {
+   "id": "r65",
+   "nombre": "65. Tiras de panza de cerdo al ajo",
+   "desc": "Nombre traducido del chino",
+   "cat": "Cerdo"
+  },
+  {
+   "id": "r66",
+   "nombre": "66. Tajadas de hongo con cerdo",
+   "cat": "Cerdo"
+  },
+  {
+   "id": "r67",
+   "nombre": "67. Chile salteado con carne de cerdo",
+   "cat": "Cerdo",
+   "pica": true
+  },
+  {
+   "id": "r68",
+   "nombre": "68. Tajadas de cerdo en sopa de verdura ácida",
+   "cat": "Cerdo"
+  },
+  {
+   "id": "r70",
+   "nombre": "70. Trocitos de pollo criollo frito salteado con chile seco",
+   "cat": "Pollo",
+   "pica": true
+  },
+  {
+   "id": "r71",
+   "nombre": "71. Pollo criollo en salsa picante",
+   "cat": "Pollo",
+   "pica": true
+  },
+  {
+   "id": "r72",
+   "nombre": "72. Pollo kung pao con verduras y maní",
+   "cat": "Pollo",
+   "pica": true
+  },
+  {
+   "id": "r73",
+   "nombre": "73. Pollo criollo al vapor con hongos",
+   "cat": "Pollo"
+  },
+  {
+   "id": "r74",
+   "nombre": "74. Pollo frío en tiritas picante",
+   "cat": "Pollo",
+   "pica": true
+  },
+  {
+   "id": "r75",
+   "nombre": "75. Pollo frito en salsa agridulce (pipasa)",
+   "cat": "Pollo"
+  },
+  {
+   "id": "r76",
+   "nombre": "76. Pollo criollo con chile y olores",
+   "cat": "Pollo",
+   "pica": true
+  },
+  {
+   "id": "r77",
+   "nombre": "77. Pollo criollo sudado en salsa ostión, aceite de ajonjolí y soya",
+   "cat": "Pollo",
+   "pica": true
+  },
+  {
+   "id": "r78",
+   "nombre": "78. Pollo criollo con papa en salsa picante",
+   "cat": "Pollo",
+   "pica": true
+  },
+  {
+   "id": "r92",
+   "nombre": "92. Camarón frito kung pao",
+   "cat": "Mariscos",
+   "pica": true
+  },
+  {
+   "id": "r93",
+   "nombre": "93. Pepino de mar con tendón",
+   "desc": "Nombre traducido del chino",
+   "cat": "Mariscos",
+   "pica": true
+  },
+  {
+   "id": "r94",
+   "nombre": "94. Pepino de mar con jengibre y cebollín",
+   "desc": "Nombre traducido del chino",
+   "cat": "Mariscos"
+  },
+  {
+   "id": "r95",
+   "nombre": "95. Ostra frita a la pimienta",
+   "cat": "Mariscos",
+   "pica": true
+  },
+  {
+   "id": "r96",
+   "nombre": "96. Cangrejo salteado con ajo empanizado frito",
+   "cat": "Mariscos",
+   "pica": true
+  },
+  {
+   "id": "r97",
+   "nombre": "97. Camarón salteado con ajo empanizado frito",
+   "cat": "Mariscos"
+  },
+  {
+   "id": "r98",
+   "nombre": "98. Almeja salteada con huevo",
+   "cat": "Mariscos",
+   "pica": true
+  },
+  {
+   "id": "r99",
+   "nombre": "99. Vieiras salteadas",
+   "cat": "Mariscos"
+  },
+  {
+   "id": "r112",
+   "nombre": "112. Carne molida con vainica ácida picante",
+   "cat": "Vegetales y otros",
+   "pica": true
+  },
+  {
+   "id": "r113",
+   "nombre": "113. Estofado de chile con tofu y carne de res",
+   "cat": "Vegetales y otros",
+   "pica": true
+  },
+  {
+   "id": "r114",
+   "nombre": "114. Huevo con tomate salteado",
+   "cat": "Vegetales y otros"
+  },
+  {
+   "id": "r115",
+   "nombre": "115. Tajadas de cordero al comino",
+   "cat": "Vegetales y otros",
+   "pica": true
+  },
+  {
+   "id": "r116",
+   "nombre": "116. Vegetales y hongos salteados con camarones",
+   "cat": "Vegetales y otros"
+  },
+  {
+   "id": "r117",
+   "nombre": "117. Tiritas de res con chile verde",
+   "cat": "Vegetales y otros",
+   "pica": true
+  },
+  {
+   "id": "r118",
+   "nombre": "118. Berenjena, papa y chile verde salteados",
+   "cat": "Vegetales y otros",
+   "pica": true
+  },
+  {
+   "id": "r119",
+   "nombre": "119. Camote caramelizado",
+   "cat": "Vegetales y otros"
+  },
+  {
+   "id": "r120",
+   "nombre": "120. Taro caramelizado",
+   "cat": "Vegetales y otros",
+   "pica": true
+  },
+  {
+   "id": "r121",
+   "nombre": "121. Sopa de tomate y huevo",
+   "cat": "Sopas"
+  },
+  {
+   "id": "r122",
+   "nombre": "122. Sopa de tilapia con tofu",
+   "cat": "Sopas"
+  },
+  {
+   "id": "r123",
+   "nombre": "123. Sopa espesa de buche de pescado",
+   "desc": "Nombre traducido del chino",
+   "cat": "Sopas"
+  },
+  {
+   "id": "r124",
+   "nombre": "124. Sopa de bolitas de pescado y vegetales",
+   "cat": "Sopas"
+  },
+  {
+   "id": "r125",
+   "nombre": "125. Sopa agripicante",
+   "cat": "Sopas"
+  },
+  {
+   "id": "r126",
+   "nombre": "126. Sopa de huevo negro",
+   "cat": "Sopas"
+  },
+  {
+   "id": "r127",
+   "nombre": "127. Sopa de pepino xigua con cerdo",
+   "cat": "Sopas"
+  },
+  {
+   "id": "r128",
+   "nombre": "128. Sopa de huevo con alga",
+   "cat": "Sopas"
+  },
+  {
+   "cat": "Platos con arroz",
+   "id": "rA12",
+   "nombre": "A12. Arroz con tiritas de cerdo",
+   "pica": true
+  },
+  {
+   "cat": "Platos con arroz",
+   "id": "rA13",
+   "nombre": "A13. Arroz con carne de res en salsa",
+   "pica": true
+  },
+  {
+   "cat": "Platos con arroz",
+   "id": "rA14",
+   "nombre": "A14. Arroz con carne de res en curry"
+  },
+  {
+   "cat": "Platos con arroz",
+   "id": "rA15",
+   "nombre": "A15. Arroz con pollo al curry"
+  },
+  {
+   "cat": "Platos con arroz",
+   "id": "rA16",
+   "nombre": "A16. Arroz con huevo y tomate"
+  },
+  {
+   "cat": "Platos con arroz",
+   "id": "rA17",
+   "nombre": "A17. Arroz frito con huevo"
+  },
+  {
+   "cat": "Platos con arroz",
+   "id": "rA18",
+   "nombre": "A18. Arroz frito con carne de res"
+  },
+  {
+   "cat": "Platos con arroz",
+   "id": "rA19",
+   "nombre": "A19. Arroz frito con camarón"
+  },
+  {
+   "cat": "Platos con arroz",
+   "id": "rA20",
+   "nombre": "A20. Arroz frito estilo Yangzhou"
+  },
+  {
+   "cat": "Fideos fritos",
+   "id": "rA21",
+   "nombre": "A21. Tallarín con tiritas de cerdo frito"
+  },
+  {
+   "cat": "Fideos fritos",
+   "id": "rA22",
+   "nombre": "A22. Chaofan frito con res (estilo chop suey)"
+  },
+  {
+   "cat": "Fideos fritos",
+   "id": "rA23",
+   "nombre": "A23. Fideo de arroz frito con tiras de cerdo"
+  },
+  {
+   "cat": "Fideos fritos",
+   "id": "rA24",
+   "nombre": "A24. Fideo udon frito con tiras de cerdo"
+  },
+  {
+   "cat": "Entradas",
+   "id": "rB1",
+   "nombre": "B1. Fideo frío",
+   "pica": true
+  },
+  {
+   "cat": "Entradas",
+   "id": "rB2",
+   "nombre": "B2. Bolitas de pescado al curry"
+  },
+  {
+   "cat": "Entradas",
+   "id": "rB3",
+   "nombre": "B3. Alitas de pollo fritas"
+  },
+  {
+   "cat": "Entradas",
+   "id": "rB4",
+   "nombre": "B4. Tofu frito con salsa"
+  },
+  {
+   "cat": "Entradas",
+   "id": "rB5",
+   "nombre": "B5. Cerdo frito",
+   "pica": true
+  },
+  {
+   "cat": "Entradas",
+   "id": "rB6",
+   "nombre": "B6. Maní frito"
+  },
+  {
+   "cat": "Cazuelas y ollas",
+   "id": "rB7",
+   "nombre": "B7. Sopa de maíz con huevo"
+  },
+  {
+   "cat": "Entradas",
+   "id": "rB8",
+   "nombre": "B8. Sopa miso con alga y tofu"
+  },
+  {
+   "cat": "Dim sum",
+   "id": "rE1",
+   "nombre": "E1. Shaomai"
+  },
+  {
+   "cat": "Dim sum",
+   "id": "rE2",
+   "nombre": "E2. Pancitos de carne al vapor"
+  },
+  {
+   "cat": "Dim sum",
+   "id": "rE3",
+   "nombre": "E3. Pan de lechón al vapor"
+  },
+  {
+   "cat": "Dim sum",
+   "id": "rE4",
+   "nombre": "E4. Empanadas al vapor"
+  },
+  {
+   "cat": "Dim sum",
+   "id": "rE5",
+   "nombre": "E5. Gyozas fritas"
+  },
+  {
+   "cat": "Dim sum",
+   "id": "rE6",
+   "nombre": "E6. Tacos fritos"
+  },
+  {
+   "cat": "Dim sum",
+   "id": "rE7",
+   "nombre": "E7. Pan de crema al vapor"
+  },
+  {
+   "cat": "Dim sum",
+   "id": "rE8",
+   "nombre": "E8. Pancitos fritos"
+  },
+  {
+   "cat": "Dim sum",
+   "id": "rE9",
+   "nombre": "E9. Papas fritas"
+  },
+  {
+   "cat": "Vegetales y otros",
+   "id": "r135",
+   "nombre": "135. Verdura salteada de temporada"
+  },
+  {
+   "cat": "Vegetales y otros",
+   "id": "r136",
+   "nombre": "136. Papa rallada salteada con chile seco",
+   "pica": true
+  },
+  {
+   "cat": "Vegetales y otros",
+   "id": "r137",
+   "nombre": "137. Repollo salteado",
+   "pica": true
+  },
+  {
+   "cat": "Vegetales y otros",
+   "id": "r138",
+   "nombre": "138. Guisante picante",
+   "pica": true
+  },
+  {
+   "cat": "Vegetales y otros",
+   "id": "r139",
+   "nombre": "139. Pepino xigua salteado",
+   "pica": true
+  },
+  {
+   "cat": "Vegetales y otros",
+   "id": "r140",
+   "nombre": "140. Mostaza china ácida picante",
+   "pica": true
+  },
+  {
+   "cat": "Vegetales y otros",
+   "id": "r141",
+   "nombre": "141. Maíz dorado"
+  },
+  {
+   "cat": "Vegetales y otros",
+   "id": "r142",
+   "nombre": "142. Tajadas de papa salteadas picantes",
+   "pica": true
+  },
+  {
+   "cat": "Vegetales y otros",
+   "id": "r143",
+   "nombre": "143. Coliflor salteado picante",
+   "pica": true
+  },
+  {
+   "cat": "Vegetales y otros",
+   "id": "r144",
+   "nombre": "144. Choysam hervido en salsa ostión"
+  },
+  {
+   "cat": "Vegetales y otros",
+   "id": "r145",
+   "nombre": "145. Hongo en salsa con verdura"
+  }
+ ],
+ "sel": [
+  "rA17",
+  "rA20",
+  "r34",
+  "r36",
+  "r52",
+  "r53",
+  "r54",
+  "rE5",
+  "rE6",
+  "r6",
+  "r135",
+  "r143",
+  "r137",
+  "rF3",
+  "rB7",
+  "r75",
+  "rA24",
+  "rA22"
+ ]
+}

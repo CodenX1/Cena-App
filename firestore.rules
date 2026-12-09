@@ -1,0 +1,46 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+
+    // La votación cierra el viernes 11 de diciembre de 2026 a las 12:00 (Guatemala, UTC-6)
+    // = 2026-12-11T18:00:00Z = 1797012000000 ms.
+    function votingOpen() { return request.time < timestamp.value(1797012000000); }
+
+    // Forma válida de un voto (evita datos raros o gigantes).
+    function validVote(d) {
+      return d.keys().hasOnly(['nombre','picks','nuevos','agregados','picante','restric','t'])
+        && d.nombre is string && d.nombre.size() > 0 && d.nombre.size() <= 40
+        && d.picks is list && d.picks.size() <= 7
+        && (!('nuevos' in d) || (d.nuevos is list && d.nuevos.size() <= 10))
+        && (!('agregados' in d) || (d.agregados is list && d.agregados.size() <= 20))
+        && (!('picante' in d) || d.picante in ['normal','suave','sin'])
+        && (!('restric' in d) || (d.restric is string && d.restric.size() <= 120));
+    }
+
+    // Votos: todos los ven. Cada quien crea y cambia SOLO el suyo, hasta el cierre.
+    // Nadie puede borrar votos, ni siquiera el organizador.
+    match /votos/{uid} {
+      allow read: if signedIn();
+      allow create, update: if signedIn() && request.auth.uid == uid
+                            && votingOpen() && validVote(request.resource.data);
+      allow delete: if false;
+    }
+
+    // Chat: todos lo leen, cada quien escribe solo sus mensajes. Sigue abierto después del cierre.
+    match /chat/{uid} {
+      allow read: if signedIn();
+      allow create, update: if signedIn() && request.auth.uid == uid
+                            && request.resource.data.keys().hasOnly(['nombre','msgs'])
+                            && request.resource.data.msgs is list
+                            && request.resource.data.msgs.size() <= 150;
+      allow delete: if false;
+    }
+
+    // Todo lo demás, cerrado.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
