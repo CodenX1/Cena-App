@@ -1,5 +1,7 @@
 {
   "projects": {
-    "default": "TU_PROYECTO_ID"
-  }
+    "default": "que-pedimos-1f12a"
+  },
+  "targets": {},
+  "etags": {}
 }

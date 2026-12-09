@@ -1,16 +1,12 @@
-// ─────────────────────────────────────────────────────────────
-//  CONFIGURACIÓN: pegá aquí los datos de tu proyecto de Firebase
-//  (Consola de Firebase → ⚙ Configuración del proyecto → Tus apps → Web)
-// ─────────────────────────────────────────────────────────────
+// Configuración de tu proyecto de Firebase
 const firebaseConfig = {
-  apiKey: "PEGAR_AQUI",
-  authDomain: "PEGAR_AQUI.firebaseapp.com",
-  projectId: "PEGAR_AQUI",
-  storageBucket: "PEGAR_AQUI.appspot.com",
-  messagingSenderId: "PEGAR_AQUI",
-  appId: "PEGAR_AQUI"
+  apiKey: "AIzaSyD9XAZ2ZnhqcKZRix1YS5m5mFGAs-f2ipI",
+  authDomain: "que-pedimos-1f12a.firebaseapp.com",
+  projectId: "que-pedimos-1f12a",
+  storageBucket: "que-pedimos-1f12a.firebasestorage.app",
+  messagingSenderId: "216337569047",
+  appId: "1:216337569047:web:baa1cefc31c783bb755352"
 };
-// ─────────────────────────────────────────────────────────────
 
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 import { getAuth, onAuthStateChanged, signInAnonymously } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
