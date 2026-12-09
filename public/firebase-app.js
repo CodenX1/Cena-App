@@ -16,7 +16,6 @@ const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const fs = getFirestore(app);
 
-// Cada persona entra de forma anónima: Firebase le da un id que el teléfono recuerda.
 const ready = new Promise((resolve) => {
   onAuthStateChanged(auth, async (u) => {
     if (u) { resolve(u); return; }
@@ -26,7 +25,6 @@ const ready = new Promise((resolve) => {
 
 const wrap = (s) => ({ id: s.id, exists: s.exists(), data: () => s.data(), metadata: s.metadata });
 
-// El menú vive en menu.json (se edita y se vuelve a publicar con firebase deploy).
 let menuCache = null;
 const menuDoc = {
   onSnapshot(cb, err) {
@@ -59,10 +57,8 @@ window.__fbResolve(async (name) => {
   const u = await ready;
   if (!u) return null;
   if (name === "db") return dbApi;
-  // El acceso de organizador es con el PIN (tocando el plato), no con la cuenta.
   if (name === "user") return { id: async () => u.uid, isOwner: async () => false, canEdit: async () => false };
   return null;
 });
 
-// Web app instalable: registra el service worker.
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
